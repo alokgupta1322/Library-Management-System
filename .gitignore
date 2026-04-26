@@ -1,0 +1,14 @@
+# Binaries
+library
+*.exe
+*.out
+*.o
+
+# Data
+data/
+*.dat
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
